@@ -72,6 +72,7 @@ storeFile=/absolute/path/to/bobobidou-upload.jks
 | `lib/pages/` | UI pages; `home_page/` is the shell, `journal/` the home tab, `analysis_page/` contains graphs, `widgets/` shared components (`BoboCard`, `SectionHeader`, `EntryIcon`…) |
 | `docs/design-system.md` | The Bobobidou design system (colors, type, voice) shared with communication material |
 | `docs/privacy/` | Privacy policy (FR `index.html`, EN `en.html`), served by GitHub Pages at `kellyroussel.github.io/Bobobidou/privacy/` and linked from Moi. Update it whenever data collection changes |
+| `store/` | Google Play listing graphics: `node store/render.js` builds the icon, feature graphics and captioned screenshot frames (FR/EN, captions in `texts.json`) into `store/out/` from the raw screenshots in `store/screens/{fr,en}/` |
 | `lib/l10n/` | `AppLocalizations` — loads `assets/lang/en.json` or `fr.json` at runtime |
 | `assets/lang/` | Translation JSON files (keys use `snake_case`) |
 

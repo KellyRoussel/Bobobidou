@@ -1,0 +1,24 @@
+{
+  "fr": {
+    "tagline": "Repérez les aliments qui reviennent avant vos douleurs",
+    "chips": ["Repas", "Douleurs", "Analyse"],
+    "screens": [
+      { "caption": "Notez vos repas et vos douleurs <em>en quelques secondes</em>", "bg": "peche" },
+      { "caption": "Prenez votre assiette en photo, <em>les ingrédients sont reconnus</em>", "bg": "corailTendre" },
+      { "caption": "Repérez les aliments qui <em>reviennent avant vos douleurs</em>", "bg": "pruneTendre" },
+      { "caption": "Vos repas et vos douleurs <em>sur 7&nbsp;jours</em>", "bg": "peche" },
+      { "caption": "Votre journal <em>reste sur votre téléphone</em>", "bg": "corailTendre" }
+    ]
+  },
+  "en": {
+    "tagline": "Spot the foods that keep showing up before your pain",
+    "chips": ["Meals", "Pain", "Analysis"],
+    "screens": [
+      { "caption": "Log meals and pain <em>in seconds</em>", "bg": "peche" },
+      { "caption": "Snap your plate, <em>ingredients are recognized</em>", "bg": "corailTendre" },
+      { "caption": "Spot the foods that <em>come before your pain</em>", "bg": "pruneTendre" },
+      { "caption": "Your meals and pain <em>over 7&nbsp;days</em>", "bg": "peche" },
+      { "caption": "Your journal <em>stays on your phone</em>", "bg": "corailTendre" }
+    ]
+  }
+}
